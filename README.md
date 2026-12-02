@@ -46,8 +46,11 @@ Make your desktop look the way you want.
 
 For developers who want to explore the source:
 
-- Node.js 20+
-- Project dependencies installed using npm
+- need nodes.js20
+- download the source
+  
+
+  
 # !!!!! 
 this is lite only since offer software under 30mb and it goes above 120 mb which is over the limit
 
