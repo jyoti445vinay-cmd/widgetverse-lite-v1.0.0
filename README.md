@@ -1,0 +1,1 @@
+# widgetverse-lite-v1.0.0
